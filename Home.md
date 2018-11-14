@@ -18,6 +18,9 @@ FLUSH PRIVILEGES;
 
 mysql -uroot -p 입력 후 password입력.
 
+***
+
+
 
 ![image](https://user-images.githubusercontent.com/29560815/48491379-c7bc8b80-e86a-11e8-98bc-53bc054b8c27.png)
 
