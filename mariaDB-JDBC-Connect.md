@@ -8,7 +8,7 @@ mysql -uroot //초기설치시 비밀번호 없이 접근가능
 
 > 초기설치시 비밀번호 생성하기 
 
-mysql -uroot  
+mysql -uroot   
 use mysql;  
 update user set password=password('1234') where user='root';  
 FLUSH PRIVILEGES;  
