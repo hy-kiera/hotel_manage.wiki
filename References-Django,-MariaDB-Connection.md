@@ -3,6 +3,7 @@
 [Django Tutorial](https://docs.djangoproject.com/ko/2.1/intro/tutorial01/)<br>
 [Django db생성](https://blog.naver.com/hjinha2/221237974907)<br>
 [Django란 무엇인가요](https://tutorial.djangogirls.org/ko/django/)<br>
+[Django models](https://docs.djangoproject.com/ko/2.1/ref/models/fields/)<br>
 
 ## Connect MariaDB and Python3
 [How to connect Python programs to MariaDB](https://mariadb.com/resources/blog/how-to-connect-python-programs-to-mariadb/)<br>
